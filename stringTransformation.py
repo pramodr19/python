@@ -69,3 +69,37 @@ print(text.title())  # Output: "   Hello, World!   "
 
 #capitalize
 print(text.capitalize())  # Output: "   hello, world!   "
+
+
+
+
+#search()
+print(text.find("World"))  # Output: 7
+print(text.find("Python"))  # Output: -1
+print("World" in text)  # Output: True
+
+
+#endswith()
+print(text.endswith("World!"))  # Output: True
+print(text.endswith("Python"))  # Output: False
+
+#startswith()
+print(text.startswith("Hello"))  # Output: True
+print(text.startswith("Python"))  # Output: False
+
+#in
+email = "john.doe@example.com"
+print("@" in email)  # Output: True
+
+
+
+
+#Validation
+text = "aaaa"
+print(text.isalnum())  # Output: True
+print(text.isalpha())  # Output: True
+print(text.isdigit())  # Output: False
+print(text.isnumeric())  # Output: True
+
+num = "12345"
+print(num.isnumeric())  # Output: True
